@@ -1509,8 +1509,86 @@
             "allowedMemberTypes": [
                 "Application"
             ],
-            "description": "Allows the app to read all security automation rules and runs, without a signed-in user.",
-            "displayName": "Read all security automation rules and runs",
+            "description": "Allows the app to read all security automation integrations without a signed-in user.",
+            "displayName": "Read all security automation integrations",
+            "id": "5f1239d7-9be2-4dcb-ac48-74f076c9dd93",
+            "isEnabled": true,
+            "origin": "Application",
+            "value": "AutomationIntegrations.Read.All",
+            "isPreAuthorizationRequired": false,
+            "isPrivate": false
+        },
+        {
+            "allowedMemberTypes": [
+                "Application"
+            ],
+            "description": "Allows the app to read, create, update, and delete all security automation integrations without a signed-in user.",
+            "displayName": "Read and write all security automation integrations",
+            "id": "5ed0170d-8ae2-43f6-a16e-fbc0fd016d17",
+            "isEnabled": true,
+            "origin": "Application",
+            "value": "AutomationIntegrations.ReadWrite.All",
+            "isPreAuthorizationRequired": false,
+            "isPrivate": false
+        },
+        {
+            "allowedMemberTypes": [
+                "Application"
+            ],
+            "description": "Allows the app to list security playbooks and read generated playbook content, including scripts, tests, and documentation, without a signed-in user.",
+            "displayName": "Read all security playbooks",
+            "id": "8012c0bf-6eef-49e9-b0a1-1b81d5c9e4af",
+            "isEnabled": true,
+            "origin": "Application",
+            "value": "AutomationPlaybooks.Read.All",
+            "isPreAuthorizationRequired": false,
+            "isPrivate": false
+        },
+        {
+            "allowedMemberTypes": [
+                "Application"
+            ],
+            "description": "Allows the app to read all security playbook executions without a signed-in user.",
+            "displayName": "Read all security playbook executions",
+            "id": "87d89551-9fa8-4d45-a8b3-14fbea15e92b",
+            "isEnabled": true,
+            "origin": "Application",
+            "value": "AutomationPlaybooks.ReadExecutions.All",
+            "isPreAuthorizationRequired": false,
+            "isPrivate": false
+        },
+        {
+            "allowedMemberTypes": [
+                "Application"
+            ],
+            "description": "Allows the app to list security playbooks and read, create, update, and delete generated playbooks without a signed-in user.",
+            "displayName": "Read and write all security playbooks",
+            "id": "4aef8a20-4652-4d8d-8e04-7b24a298ad65",
+            "isEnabled": true,
+            "origin": "Application",
+            "value": "AutomationPlaybooks.ReadWrite.All",
+            "isPreAuthorizationRequired": false,
+            "isPrivate": false
+        },
+        {
+            "allowedMemberTypes": [
+                "Application"
+            ],
+            "description": "Allows the app to create and read all security playbook executions without a signed-in user.",
+            "displayName": "Create and read all security playbook executions",
+            "id": "e5b6e2ad-52f5-4c7b-8adf-44cc872ef2e1",
+            "isEnabled": true,
+            "origin": "Application",
+            "value": "AutomationPlaybooks.ReadWriteExecutions.All",
+            "isPreAuthorizationRequired": false,
+            "isPrivate": false
+        },
+        {
+            "allowedMemberTypes": [
+                "Application"
+            ],
+            "description": "Allows the app to read all security automation rules, without a signed-in user.",
+            "displayName": "Read all security automation rules",
             "id": "d80433ba-c09b-4b88-a6bf-1082396453c1",
             "isEnabled": true,
             "origin": "Application",
@@ -1522,7 +1600,7 @@
             "allowedMemberTypes": [
                 "Application"
             ],
-            "description": "Allows the app to read and write all security automation rules, and read their runs, without a signed-in user.",
+            "description": "Allows the app to read and write all security automation rules, without a signed-in user.",
             "displayName": "Read and write all security automation rules",
             "id": "7204d4f0-1c22-42ce-adf2-a9f29db01c68",
             "isEnabled": true,
@@ -2744,7 +2822,7 @@
             "allowedMemberTypes": [
                 "Application"
             ],
-            "description": "Allows the app to read, create, update, and delete Copilot spending policies without a signed-in user. It can set the initial audience, read and change alert recipients, and select a billing method. New or changed policies may take effect immediately and restrict user spending. The app can also see who created and last modified each policy.",
+            "description": "Allows the app to read, create, and update Copilot spending policies without a signed-in user. It can manage alert settings and recipients, set the initial audience, and select a billing method. New or changed policies may take effect immediately and restrict user spending. The app can also see who created and last modified each policy. Deleting a policy requires a signed-in administrator.",
             "displayName": "Read and write Copilot spending policies",
             "id": "14b35599-28a4-4a40-bc65-7cdca3d4e141",
             "isEnabled": true,
@@ -2770,7 +2848,20 @@
             "allowedMemberTypes": [
                 "Application"
             ],
-            "description": "Allows the app to read all organizational Copilot cost management data without a signed-in user, including any user's credit balance, per-user rankings and itemized usage, usage by security group, spending policies, their configuration and assignments, and the identities of policy creators, modifiers, and alert recipients. This is the broadest Copilot cost management read permission.",
+            "description": "Allows the app to read organizational Copilot cost data without a signed-in user: any named user's credit balance, per-user consumption rankings, usage by security group, and raw per-user consumption by service or activity session. This exposes users' consumption, group identifiers, native session identifiers when available, and first and last activity timestamps.",
+            "displayName": "Read Copilot cost data for all users and groups",
+            "id": "1e10acef-60ab-47bf-bf88-7fd8d39f7faa",
+            "isEnabled": true,
+            "origin": "Application",
+            "value": "CopilotCostManagement-UserData.Read.All",
+            "isPreAuthorizationRequired": false,
+            "isPrivate": false
+        },
+        {
+            "allowedMemberTypes": [
+                "Application"
+            ],
+            "description": "Allows the app to read all organizational Copilot cost data without a signed-in user: tenant and user credit balances, service and funding-class reports, per-user rankings, raw usage by service or session, native session IDs when available, first and last activity timestamps, security-group usage, spending policies, configuration, assignments, and creator, modifier and alert-recipient identities.",
             "displayName": "Read all Copilot cost management data",
             "id": "f033faa1-6d51-46ba-824a-ad86f514eed1",
             "isEnabled": true,
@@ -3634,6 +3725,19 @@
             "isEnabled": true,
             "origin": "Application",
             "value": "Domain.ReadWrite.All",
+            "isPreAuthorizationRequired": false,
+            "isPrivate": false
+        },
+        {
+            "allowedMemberTypes": [
+                "Application"
+            ],
+            "description": "Allows the app to read dynamic permission detections and their remediation history across all catalogs in the organization, without a signed-in user. Does not allow configuration changes, remediation execution, or access to orchestration sessions, requests, or assignments.",
+            "displayName": "Read all dynamic permission detections and remediation history",
+            "id": "3d67268e-b577-45f4-8feb-347a5ca24a37",
+            "isEnabled": true,
+            "origin": "Application",
+            "value": "DynamicPermissions.Read.DetectionAndRemediation",
             "isPreAuthorizationRequired": false,
             "isPrivate": false
         },
@@ -5201,6 +5305,32 @@
             "allowedMemberTypes": [
                 "Application"
             ],
+            "description": "Allows the app to read identity lifecycle policies for external guests in the organization, without a signed-in user.",
+            "displayName": "Read identity lifecycle policies for external guests",
+            "id": "b5847c52-61b1-4d49-af78-317c35c0312b",
+            "isEnabled": true,
+            "origin": "Application",
+            "value": "LifecyclePolicies-Guests.Read.All",
+            "isPreAuthorizationRequired": false,
+            "isPrivate": false
+        },
+        {
+            "allowedMemberTypes": [
+                "Application"
+            ],
+            "description": "Allows the app to create, update, and delete identity lifecycle policies for external guests in the organization, without a signed-in user.",
+            "displayName": "Read and write identity lifecycle policies for external guests",
+            "id": "c1f593ee-95ab-4ff0-9112-476cc8105f6d",
+            "isEnabled": true,
+            "origin": "Application",
+            "value": "LifecyclePolicies-Guests.ReadWrite.All",
+            "isPreAuthorizationRequired": false,
+            "isPrivate": false
+        },
+        {
+            "allowedMemberTypes": [
+                "Application"
+            ],
             "description": "Allows the app to read all Lifecycle workflows custom task extensions without a signed-in user.",
             "displayName": "Read all Lifecycle workflows custom task extensionss",
             "id": "2cb19e7d-9012-40bf-9a22-69fc776af8b0",
@@ -6267,12 +6397,12 @@
             "allowedMemberTypes": [
                 "Application"
             ],
-            "description": "Allows the app to read your organization's feature toggle policy without a signed-in user.",
-            "displayName": "Read feature toggle policy",
-            "id": "e40cb444-6d43-4ec1-812c-7d2558b795a1",
+            "description": "Allows the app to read all authentication method policies for the tenant, without a signed-in user. ",
+            "displayName": "Read authentication method policies",
+            "id": "8e3bc81b-d2f3-4b7b-838c-32c88218d2f0",
             "isEnabled": true,
             "origin": "Application",
-            "value": "Policy.Read.AuthFeatureToggle",
+            "value": "Policy.Read.AuthenticationMethod",
             "isPreAuthorizationRequired": false,
             "isPrivate": false
         },
@@ -6280,12 +6410,12 @@
             "allowedMemberTypes": [
                 "Application"
             ],
-            "description": "Allows the app to read all authentication method policies for the tenant, without a signed-in user. ",
-            "displayName": "Read authentication method policies",
-            "id": "8e3bc81b-d2f3-4b7b-838c-32c88218d2f0",
+            "description": "Allows the app to read your organization's feature toggle policy without a signed-in user.",
+            "displayName": "Read feature toggle policy",
+            "id": "e40cb444-6d43-4ec1-812c-7d2558b795a1",
             "isEnabled": true,
             "origin": "Application",
-            "value": "Policy.Read.AuthenticationMethod",
+            "value": "Policy.Read.AuthFeatureToggle",
             "isPreAuthorizationRequired": false,
             "isPrivate": false
         },
@@ -6423,19 +6553,6 @@
             "allowedMemberTypes": [
                 "Application"
             ],
-            "description": "Allows the app to read and update your organization's feature toggle policy without a signed-in user.",
-            "displayName": "Read and write feature toggle policy",
-            "id": "8001e13e-118d-41c3-b49b-23d85b97ce96",
-            "isEnabled": true,
-            "origin": "Application",
-            "value": "Policy.ReadWrite.AuthFeatureToggle",
-            "isPreAuthorizationRequired": false,
-            "isPrivate": false
-        },
-        {
-            "allowedMemberTypes": [
-                "Application"
-            ],
             "description": "Allows the app to read and write all authentication flow policies for the tenant, without a signed-in user.",
             "displayName": "Read and write authentication flow policies",
             "id": "25f85f3c-f66c-4205-8cd5-de92dd7f0cec",
@@ -6455,6 +6572,19 @@
             "isEnabled": true,
             "origin": "Application",
             "value": "Policy.ReadWrite.AuthenticationMethod",
+            "isPreAuthorizationRequired": false,
+            "isPrivate": false
+        },
+        {
+            "allowedMemberTypes": [
+                "Application"
+            ],
+            "description": "Allows the app to read and update your organization's feature toggle policy without a signed-in user.",
+            "displayName": "Read and write feature toggle policy",
+            "id": "8001e13e-118d-41c3-b49b-23d85b97ce96",
+            "isEnabled": true,
+            "origin": "Application",
+            "value": "Policy.ReadWrite.AuthFeatureToggle",
             "isPreAuthorizationRequired": false,
             "isPrivate": false
         },
@@ -7365,6 +7495,19 @@
             "isEnabled": true,
             "origin": "Application",
             "value": "ResourcePolicyEvaluation.Read.All",
+            "isPreAuthorizationRequired": false,
+            "isPrivate": false
+        },
+        {
+            "allowedMemberTypes": [
+                "Application"
+            ],
+            "description": "Allows the app to read and query Entra Resource Policy evaluation audit events for your organization, without a signed-in user.",
+            "displayName": "Read all resource policy evaluation events",
+            "id": "80e08075-4d97-48e8-a02b-4364b3266255",
+            "isEnabled": true,
+            "origin": "Application",
+            "value": "ResourcePolicyEvaluationEvent.Read.All",
             "isPreAuthorizationRequired": false,
             "isPrivate": false
         },
@@ -9621,8 +9764,8 @@
             "allowedMemberTypes": [
                 "Application"
             ],
-            "description": "Allows the app to run hunting queries and read shared saved hunting queries, without a signed-in user.",
-            "displayName": "Run hunting queries and read shared saved hunting queries",
+            "description": "Allows the app to run hunting queries and read hunting schema tables, shared saved hunting queries, and built-in and shared saved hunting functions, without a signed-in user.",
+            "displayName": "Run hunting queries and read schemas, shared queries, and functions",
             "id": "dd98c7f5-2d42-42d3-a0e4-633161547251",
             "isEnabled": true,
             "origin": "Application",
@@ -9634,8 +9777,8 @@
             "allowedMemberTypes": [
                 "Application"
             ],
-            "description": "Allows the app to run hunting queries and to read and write hunting functions, without a signed-in user.",
-            "displayName": "Run hunting queries and manage all hunting functions",
+            "description": "Allows the app to run hunting queries and to read and write shared hunting functions, without a signed-in user.",
+            "displayName": "Run hunting queries and manage shared hunting functions",
             "id": "6e251752-0d87-4158-b87b-b60e768fa657",
             "isEnabled": true,
             "origin": "Application",
@@ -11650,23 +11793,89 @@
             "isPrivate": false
         },
         {
-            "adminConsentDescription": "Allows the app to read all security automation rules and runs, on behalf of the signed-in user.",
-            "adminConsentDisplayName": "Read all security automation rules and runs",
+            "adminConsentDescription": "Allows the app to read all security automation integrations on behalf of the signed-in user.",
+            "adminConsentDisplayName": "Read all security automation integrations",
+            "id": "850bd696-215d-4432-900e-cab9496ce6b5",
+            "isEnabled": true,
+            "type": "Admin",
+            "userConsentDescription": "Allows the app to read security automation integrations that you have access to.",
+            "userConsentDisplayName": "Read all security automation integrations",
+            "value": "AutomationIntegrations.Read.All",
+            "isPrivate": false
+        },
+        {
+            "adminConsentDescription": "Allows the app to read, create, update, and delete all security automation integrations on behalf of the signed-in user.",
+            "adminConsentDisplayName": "Read and write all security automation integrations",
+            "id": "7d1a60e9-b608-400d-b8f2-65a95438e96c",
+            "isEnabled": true,
+            "type": "Admin",
+            "userConsentDescription": "Allows the app to read, create, update, and delete security automation integrations that you have access to.",
+            "userConsentDisplayName": "Read and write all security automation integrations",
+            "value": "AutomationIntegrations.ReadWrite.All",
+            "isPrivate": false
+        },
+        {
+            "adminConsentDescription": "Allows the app to list security playbooks and read generated playbook content, including scripts, tests, and documentation, on behalf of the signed-in user.",
+            "adminConsentDisplayName": "Read all security playbooks",
+            "id": "cd3a6f00-4fd3-48cf-b34f-062544061c82",
+            "isEnabled": true,
+            "type": "Admin",
+            "userConsentDescription": "Allows the app to list security playbooks and read generated playbook content that you have access to.",
+            "userConsentDisplayName": "Read all security playbooks",
+            "value": "AutomationPlaybooks.Read.All",
+            "isPrivate": false
+        },
+        {
+            "adminConsentDescription": "Allows the app to read all security playbook executions on behalf of the signed-in user.",
+            "adminConsentDisplayName": "Read all security playbook executions",
+            "id": "4bbc32e8-2681-4b09-aabe-2216d0f4208f",
+            "isEnabled": true,
+            "type": "Admin",
+            "userConsentDescription": "Allows the app to read security playbook executions that you have access to.",
+            "userConsentDisplayName": "Read all security playbook executions",
+            "value": "AutomationPlaybooks.ReadExecutions.All",
+            "isPrivate": false
+        },
+        {
+            "adminConsentDescription": "Allows the app to list security playbooks and read, create, update, and delete generated playbooks on behalf of the signed-in user.",
+            "adminConsentDisplayName": "Read and write all security playbooks",
+            "id": "2d15215e-efc2-4124-b375-19b99ba0addf",
+            "isEnabled": true,
+            "type": "Admin",
+            "userConsentDescription": "Allows the app to list security playbooks and read, create, update, and delete generated playbooks that you have access to.",
+            "userConsentDisplayName": "Read and write all security playbooks",
+            "value": "AutomationPlaybooks.ReadWrite.All",
+            "isPrivate": false
+        },
+        {
+            "adminConsentDescription": "Allows the app to create and read all security playbook executions on behalf of the signed-in user.",
+            "adminConsentDisplayName": "Create and read all security playbook executions",
+            "id": "5fb5a676-bb4d-4456-b19b-ad7b8012ab6b",
+            "isEnabled": true,
+            "type": "Admin",
+            "userConsentDescription": "Allows the app to create and read security playbook executions that you have access to.",
+            "userConsentDisplayName": "Create and read all security playbook executions",
+            "value": "AutomationPlaybooks.ReadWriteExecutions.All",
+            "isPrivate": false
+        },
+        {
+            "adminConsentDescription": "Allows the app to read all security automation rules, on behalf of the signed-in user.",
+            "adminConsentDisplayName": "Read all security automation rules",
             "id": "bca94595-72ec-4c72-9d5b-dd0161da49bb",
             "isEnabled": true,
             "type": "Admin",
-            "userConsentDescription": "Allows the app to read all security automation rules and runs that you have access to.",
-            "userConsentDisplayName": "Read all security automation rules and runs",
+            "userConsentDescription": "Allows the app to read all security automation rules that you have access to.",
+            "userConsentDisplayName": "Read all security automation rules",
             "value": "AutomationRules.Read.All",
             "isPrivate": false
         },
         {
-            "adminConsentDescription": "Allows the app to read and write all security automation rules, and read their runs, on behalf of the signed-in user.",
+            "adminConsentDescription": "Allows the app to read and write all security automation rules, on behalf of the signed-in user.",
             "adminConsentDisplayName": "Read and write all security automation rules",
             "id": "8319ce7f-47f7-4c79-b118-9690338f9356",
             "isEnabled": true,
             "type": "Admin",
-            "userConsentDescription": "Allows the app to read and write all security automation rules, and read their runs, that you have access to.",
+            "userConsentDescription": "Allows the app to read and write all security automation rules that you have access to.",
             "userConsentDisplayName": "Read and write all security automation rules",
             "value": "AutomationRules.ReadWrite.All",
             "isPrivate": false
@@ -12695,23 +12904,23 @@
             "isPrivate": false
         },
         {
-            "adminConsentDescription": "Allows the app to read identity-attributed Copilot cost management data for the organization on behalf of the signed-in user, including any named user's Copilot credit balance, per-user consumption rankings, and usage aggregated by security group. This exposes individual users' Copilot consumption and the identifiers of the security groups used to scope Copilot spending.",
+            "adminConsentDescription": "Allows the app to read organizational Copilot cost data on behalf of the signed-in user: any named user's credit balance, per-user consumption rankings, usage by security group, and raw per-user consumption by service or activity session. This exposes users' consumption, group identifiers, native session identifiers when available, and first and last activity timestamps.",
             "adminConsentDisplayName": "Read Copilot cost data for all users and groups",
             "id": "d3f39420-6eec-4e63-98ba-b2866ef3ba99",
             "isEnabled": true,
             "type": "Admin",
-            "userConsentDescription": "Allows the app to read Copilot cost data attributed to individual users and security groups in your organization, on your behalf. This includes any named user's Copilot credit balance, per-user consumption rankings, and usage totalled by security group.",
+            "userConsentDescription": "Allows the app to read Copilot cost data attributed to individual users and security groups in your organization, on your behalf. This includes any named user's credit balance, consumption rankings, usage totalled by security group, and raw usage grouped by service or activity session, including session identifiers when available and first and last activity timestamps.",
             "userConsentDisplayName": "Read Copilot cost data for all users and groups",
             "value": "CopilotCostManagement-UserData.Read.All",
             "isPrivate": false
         },
         {
-            "adminConsentDescription": "Allows the app to read all organizational Copilot cost management data on behalf of the signed-in user, including any user's credit balance, per-user rankings and itemized usage, usage by security group, spending policies, their configuration and assignments, and the identities of policy creators, modifiers, and alert recipients. This is the broadest Copilot cost management read permission.",
+            "adminConsentDescription": "Allows the app to read all Copilot cost data on behalf of the signed-in user: any user's credit balance, rankings, raw usage by service or activity session, native session identifiers when available, first and last activity timestamps, security-group usage, spending policies, configuration, assignments, and creator, modifier and alert-recipient identities. This is the broadest read permission.",
             "adminConsentDisplayName": "Read all Copilot cost management data",
             "id": "c0fcd4f8-e2a8-4162-892c-652d9bb651fd",
             "isEnabled": true,
             "type": "Admin",
-            "userConsentDescription": "Allows the app to read all of your organization's Copilot cost management data on your behalf. This includes data attributed to individual people: any named user's Copilot credit balance, per-user consumption rankings, itemized usage events, and usage totalled by security group, along with Copilot spending policies, who they apply to, and who receives their alerts.",
+            "userConsentDescription": "Allows the app to read all your organization's Copilot cost data on your behalf: any user's credit balance, consumption rankings, raw usage by service or activity session, session identifiers when available, first and last activity timestamps, security-group usage, spending policies, who they apply to, and who receives their alerts.",
             "userConsentDisplayName": "Read all Copilot cost management data",
             "value": "CopilotCostManagement.Read.All",
             "isPrivate": false
@@ -13509,6 +13718,61 @@
             "isPrivate": false
         },
         {
+            "adminConsentDescription": "Allows the app to read all governed Dynamic Access assignments and their lifecycle state in your organization for administrative inspection on behalf of the signed-in user. Access is tenant-wide, not limited to the signed-in user or an on-behalf-of target. Does not authorize changes or linked request content, and is not an inventory of all native grants.",
+            "adminConsentDisplayName": "Read all Dynamic Access assignments in the tenant",
+            "id": "985b2019-24a2-4f97-9911-727834ff32e2",
+            "isEnabled": true,
+            "type": "Admin",
+            "userConsentDescription": "Allows the app to read all governed Dynamic Access assignments and their lifecycle state in your organization for administrative inspection on your behalf. Access is tenant-wide, not limited to your assignments or an on-behalf-of target. Does not authorize changes or linked request content, and is not an inventory of all native grants.",
+            "userConsentDisplayName": "Read all Dynamic Access assignments in the tenant",
+            "value": "DynamicPermissionAssignments.Read.All",
+            "isPrivate": false
+        },
+        {
+            "adminConsentDescription": "Allows the app to read all Dynamic Access requests in your organization for administrative inspection on behalf of the signed-in user. Includes assessment and approval history. Access is tenant-wide, not limited to the signed-in user or an on-behalf-of target. Does not allow approval decisions, other changes, or access to session conversations.",
+            "adminConsentDisplayName": "Read all Dynamic Access requests in the tenant",
+            "id": "61df72fa-8e06-441a-9a3d-338fa101451b",
+            "isEnabled": true,
+            "type": "Admin",
+            "userConsentDescription": "Allows the app to read all Dynamic Access requests in your organization for administrative inspection on your behalf. Includes assessment and approval history. Access is tenant-wide, not limited to your requests or an on-behalf-of target. Does not allow approval decisions, other changes, or access to session conversations.",
+            "userConsentDisplayName": "Read all Dynamic Access requests in the tenant",
+            "value": "DynamicPermissionRequests.Read.All",
+            "isPrivate": false
+        },
+        {
+            "adminConsentDescription": "Allows the app to read dynamic permission detections and their remediation history in catalogs the signed-in user is authorized to access, on behalf of the signed-in user. Does not allow configuration changes, remediation execution, or access to orchestration sessions, requests, or assignments.",
+            "adminConsentDisplayName": "Read dynamic permission detections and remediation history",
+            "id": "babc7103-1786-4c22-8fba-491217f0f810",
+            "isEnabled": true,
+            "type": "Admin",
+            "userConsentDescription": "Allows the app to read dynamic permission detections and their remediation history in catalogs you are authorized to access. Does not allow configuration changes, remediation execution, or access to orchestration sessions, requests, or assignments.",
+            "userConsentDisplayName": "Read dynamic permission detections and remediation history",
+            "value": "DynamicPermissions.Read.DetectionAndRemediation",
+            "isPrivate": false
+        },
+        {
+            "adminConsentDescription": "Allows the app to read all Dynamic Access sessions in your organization for administrative inspection on behalf of the signed-in user. Includes intent and clarification content. Access is tenant-wide, not limited to the signed-in user or an on-behalf-of target. Does not allow session creation, continuation, submission, or other changes.",
+            "adminConsentDisplayName": "Read all Dynamic Access sessions in the tenant",
+            "id": "efef163b-c894-49d6-82ee-071472782863",
+            "isEnabled": true,
+            "type": "Admin",
+            "userConsentDescription": "Allows the app to read all Dynamic Access sessions in your organization for administrative inspection on your behalf. Includes intent and clarification content. Access is tenant-wide, not limited to your sessions or an on-behalf-of target. Does not allow session creation, continuation, submission, or other changes.",
+            "userConsentDisplayName": "Read all Dynamic Access sessions in the tenant",
+            "value": "DynamicPermissionSessions.Read.All",
+            "isPrivate": false
+        },
+        {
+            "adminConsentDescription": "Allows the app to create and manage Dynamic Access sessions, submit access requests, and read related requests and assignments for the signed-in user, including requests they are authorized to make on behalf of another target. Allows approval or denial only when the signed-in user is an authorized approver. Does not allow tenant-wide administrative reads or access to arbitrary targets.",
+            "adminConsentDisplayName": "Manage your Dynamic Access journeys",
+            "id": "68f8f0ef-0f3b-43ab-b937-b9dbafd6e98d",
+            "isEnabled": true,
+            "type": "User",
+            "userConsentDescription": "Allows the app to create and manage your Dynamic Access sessions, submit your access requests, and read your related requests and assignments, including requests you are authorized to make on behalf of another target. Allows approval or denial only for requests you are authorized to decide. Does not allow tenant-wide administrative reads or access to arbitrary targets.",
+            "userConsentDisplayName": "Manage your Dynamic Access journeys",
+            "value": "DynamicPermissionSubjectAccess.ReadWrite",
+            "isPrivate": false
+        },
+        {
             "adminConsentDescription": "Allows the app to have the same access to mailboxes as the signed-in user via Exchange ActiveSync.",
             "adminConsentDisplayName": "Access mailboxes via Exchange ActiveSync",
             "id": "ff91d191-45a0-43fd-b837-bd682c4a0b0f",
@@ -14059,35 +14323,35 @@
             "isPrivate": false
         },
         {
-            "adminConsentDescription": "Allows the application to manage file storage container types on behalf of the signed in user. The user must be a SharePoint Embedded Admin or Global Admin.",
-            "adminConsentDisplayName": "Manage file storage container types on behalf of the signed in user",
+            "adminConsentDescription": "Allows the app to create, read, update, and delete file storage container types on behalf of the signed-in user.",
+            "adminConsentDisplayName": "Manage file storage container types",
             "id": "8e6ec84c-5fcd-4cc7-ac8a-2296efc0ed9b",
             "isEnabled": true,
             "type": "User",
-            "userConsentDescription": "Allows the app to access a subset of storage container types on your behalf. You must be a SharePoint Embedded Admin or Global Admin.",
-            "userConsentDisplayName": "Manage file storage container types on your behalf",
+            "userConsentDescription": "Allows the app to create, read, update, and delete file storage container types on your behalf.",
+            "userConsentDisplayName": "Manage file storage container types",
             "value": "FileStorageContainerType.Manage.All",
             "isPrivate": false
         },
         {
-            "adminConsentDescription": "Allows the application to manage file storage container type registrations on behalf of the signed in user. The user must be a SharePoint Embedded Admin or Global Admin.",
-            "adminConsentDisplayName": "Manage file storage container type registrations on behalf of the signed in user",
+            "adminConsentDescription": "Allows the application to manage file storage container type registrations on behalf of the signed-in user.",
+            "adminConsentDisplayName": "Manage file storage container type registrations",
             "id": "c319a7df-930e-44c0-a43b-7e5e9c7f4f24",
             "isEnabled": true,
             "type": "User",
-            "userConsentDescription": "Allows the app to access a subset of storage container type registrations on your behalf. You must be a SharePoint Embedded Admin or Global Admin.",
-            "userConsentDisplayName": "Manage file storage container type registrations on your behalf",
+            "userConsentDescription": "Allows the app to manage file storage container type registrations on your behalf.",
+            "userConsentDisplayName": "Manage file storage container type registrations",
             "value": "FileStorageContainerTypeReg.Manage.All",
             "isPrivate": false
         },
         {
-            "adminConsentDescription": "Allows the application to manage selected file storage container type registrations on behalf of the signed in user. The user must be a SharePoint Embedded Admin or Global Admin.",
-            "adminConsentDisplayName": "Access selected file storage container type registrations.",
+            "adminConsentDescription": "Allows the application to manage selected file storage container type registrations on behalf of the signed-in user.",
+            "adminConsentDisplayName": "Manage selected file storage container type registrations",
             "id": "d1e4f63a-1569-475c-b9b2-bdc140405e38",
             "isEnabled": true,
             "type": "User",
-            "userConsentDescription": "Allows the application to manage selected file storage container type registrations on your behalf. You must be a SharePoint Embedded Admin or Global Admin.",
-            "userConsentDisplayName": "Access selected file storage container type registrations.",
+            "userConsentDescription": "Allows the application to manage selected file storage container type registrations on your behalf.",
+            "userConsentDisplayName": "Manage selected file storage container type registrations",
             "value": "FileStorageContainerTypeReg.Selected",
             "isPrivate": false
         },
@@ -14952,12 +15216,34 @@
         {
             "adminConsentDescription": "Allows the app to read identity lifecycle policies for external guests on behalf of the signed-in user.",
             "adminConsentDisplayName": "Read identity lifecycle policies for external guests",
+            "id": "d6929e72-6778-4052-a077-554d7bd7321a",
+            "isEnabled": true,
+            "type": "Admin",
+            "userConsentDescription": "Allows the app to read identity lifecycle policies for external guests on your behalf.",
+            "userConsentDisplayName": "Read identity lifecycle policies for external guests",
+            "value": "LifecyclePolicies-Guests.Read",
+            "isPrivate": false
+        },
+        {
+            "adminConsentDescription": "Allows the app to read identity lifecycle policies for external guests on behalf of the signed-in user.",
+            "adminConsentDisplayName": "Read identity lifecycle policies for external guests",
             "id": "1bbb7916-b98a-449f-8ee4-c68bfcba5724",
             "isEnabled": true,
             "type": "Admin",
             "userConsentDescription": "Allows the app to read identity lifecycle policies for external guests on your behalf.",
             "userConsentDisplayName": "Read identity lifecycle policies for external guests",
             "value": "LifecyclePolicies-Guests.Read.All",
+            "isPrivate": false
+        },
+        {
+            "adminConsentDescription": "Allows the app to create, update, and delete identity lifecycle policies for external guests on behalf of the signed-in user.",
+            "adminConsentDisplayName": "Read and write identity lifecycle policies for external guests",
+            "id": "568a8e56-b623-4739-8c75-c8c68a79a105",
+            "isEnabled": true,
+            "type": "Admin",
+            "userConsentDescription": "Allows the app to create, update, and delete identity lifecycle policies for external guests on your behalf.",
+            "userConsentDisplayName": "Read and write identity lifecycle policies for external guests",
+            "value": "LifecyclePolicies-Guests.ReadWrite",
             "isPrivate": false
         },
         {
@@ -16083,17 +16369,6 @@
             "isPrivate": false
         },
         {
-            "adminConsentDescription": "Allows the app to read your organization's feature toggle policy on behalf of the signed-in user.",
-            "adminConsentDisplayName": "Read your feature toggle policy",
-            "id": "7507098b-7bae-49d4-9d50-5993a7ad2987",
-            "isEnabled": true,
-            "type": "Admin",
-            "userConsentDescription": "Allows the app to read your organization's feature toggle policy on your behalf.",
-            "userConsentDisplayName": "Read your feature toggle policy",
-            "value": "Policy.Read.AuthFeatureToggle",
-            "isPrivate": false
-        },
-        {
             "adminConsentDescription": "Allows the app to read the authentication method policies, on behalf of the signed-in user. ",
             "adminConsentDisplayName": "Read authentication method policies",
             "id": "a6ff13ac-1851-4993-8ca9-a671d70de2d5",
@@ -16102,6 +16377,17 @@
             "userConsentDescription": "Allows the app to read the authentication method policies for your tenant, on your behalf.",
             "userConsentDisplayName": "Read your authentication method policies ",
             "value": "Policy.Read.AuthenticationMethod",
+            "isPrivate": false
+        },
+        {
+            "adminConsentDescription": "Allows the app to read your organization's feature toggle policy on behalf of the signed-in user.",
+            "adminConsentDisplayName": "Read your feature toggle policy",
+            "id": "7507098b-7bae-49d4-9d50-5993a7ad2987",
+            "isEnabled": true,
+            "type": "Admin",
+            "userConsentDescription": "Allows the app to read your organization's feature toggle policy on your behalf.",
+            "userConsentDisplayName": "Read your feature toggle policy",
+            "value": "Policy.Read.AuthFeatureToggle",
             "isPrivate": false
         },
         {
@@ -16215,17 +16501,6 @@
             "isPrivate": false
         },
         {
-            "adminConsentDescription": "Allows the app to read and update your organization's feature toggle policy on behalf of the signed-in user.",
-            "adminConsentDisplayName": "Read and write your feature toggle policy",
-            "id": "c0b02b42-c585-4b44-af20-171be09a05a7",
-            "isEnabled": true,
-            "type": "Admin",
-            "userConsentDescription": "Allows the app to read and update your organization's feature toggle policy on your behalf.",
-            "userConsentDisplayName": "Read and write your feature toggle policy",
-            "value": "Policy.ReadWrite.AuthFeatureToggle",
-            "isPrivate": false
-        },
-        {
             "adminConsentDescription": "Allows the app to read and write the authentication flow policies, on behalf of the signed-in user.",
             "adminConsentDisplayName": "Read and write authentication flow policies",
             "id": "edb72de9-4252-4d03-a925-451deef99db7",
@@ -16245,6 +16520,17 @@
             "userConsentDescription": "Allows the app to read and write the authentication method policies for your tenant, on your behalf.",
             "userConsentDisplayName": "Read and write your authentication method policies ",
             "value": "Policy.ReadWrite.AuthenticationMethod",
+            "isPrivate": false
+        },
+        {
+            "adminConsentDescription": "Allows the app to read and update your organization's feature toggle policy on behalf of the signed-in user.",
+            "adminConsentDisplayName": "Read and write your feature toggle policy",
+            "id": "c0b02b42-c585-4b44-af20-171be09a05a7",
+            "isEnabled": true,
+            "type": "Admin",
+            "userConsentDescription": "Allows the app to read and update your organization's feature toggle policy on your behalf.",
+            "userConsentDisplayName": "Read and write your feature toggle policy",
+            "value": "Policy.ReadWrite.AuthFeatureToggle",
             "isPrivate": false
         },
         {
@@ -17224,6 +17510,17 @@
             "userConsentDescription": "Allows the app to evaluate resource policies, on your behalf.",
             "userConsentDisplayName": "Evaluate resource policies",
             "value": "ResourcePolicyEvaluation.Read.All",
+            "isPrivate": false
+        },
+        {
+            "adminConsentDescription": "Allows the app to read and query Entra Resource Policy evaluation audit events for your organization, on behalf of the signed-in user.",
+            "adminConsentDisplayName": "Read resource policy evaluation events",
+            "id": "df7ed80a-08e9-4d9a-912d-e610e98fea4f",
+            "isEnabled": true,
+            "type": "Admin",
+            "userConsentDescription": "Allows the app to read and query Entra Resource Policy evaluation audit events for your organization, on your behalf.",
+            "userConsentDisplayName": "Read resource policy evaluation events",
+            "value": "ResourcePolicyEvaluationEvent.Read.All",
             "isPrivate": false
         },
         {
@@ -19218,13 +19515,13 @@
             "isPrivate": false
         },
         {
-            "adminConsentDescription": "Allows the app to run hunting queries and read saved hunting queries, on behalf of the signed-in user.",
-            "adminConsentDisplayName": "Run hunting queries and read saved hunting queries",
+            "adminConsentDescription": "Allows the app to run hunting queries and read hunting schema tables, saved hunting queries, and built-in and saved hunting functions, on behalf of the signed-in user.",
+            "adminConsentDisplayName": "Run hunting queries and read schemas, saved queries, and functions",
             "id": "b152eca8-ea73-4a48-8c98-1a6742673d99",
             "isEnabled": true,
             "type": "Admin",
-            "userConsentDescription": "Allows the app to run hunting queries that you can execute and read saved hunting queries that you can access.",
-            "userConsentDisplayName": "Run hunting queries and read saved hunting queries",
+            "userConsentDescription": "Allows the app to run hunting queries and read hunting schema tables, saved hunting queries, and built-in and saved hunting functions that you can access.",
+            "userConsentDisplayName": "Run hunting queries and read schemas, saved queries, and functions",
             "value": "ThreatHunting.Read.All",
             "isPrivate": false
         },
