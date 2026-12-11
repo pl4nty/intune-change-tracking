@@ -1,0 +1,80 @@
+{
+    "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingDefinition",
+    "accessTypes": "none",
+    "keywords": [
+        "EnableProxyOverrideRulesForAllUsers",
+        "Allow proxy override rules for unaffiliated users",
+        "\\Microsoft Edge\\Proxy server",
+        "Both",
+        "Software\\Policies\\Microsoft\\Edge",
+        "Proxy server"
+    ],
+    "infoUrls": [],
+    "baseUri": "./Device/Vendor/MSFT/Policy",
+    "offsetUri": "/Config/microsoft_edge~Policy~microsoft_edge~Proxy/EnableProxyOverrideRulesForAllUsers",
+    "rootDefinitionId": "device_vendor_msft_policy_config_microsoft_edge~policy~microsoft_edge~proxy_enableproxyoverriderulesforallusers",
+    "categoryId": "fe845e81-5993-4a65-b22a-decfc5928c65",
+    "settingUsage": "configuration",
+    "uxBehavior": "toggle",
+    "visibility": "settingsCatalog,template",
+    "riskLevel": "low",
+    "id": "device_vendor_msft_policy_config_microsoft_edge~policy~microsoft_edge~proxy_enableproxyoverriderulesforallusers",
+    "description": "When this policy is set to 0 or left unset, the ProxyOverrideRules policy will only be applied at the user scope for affiliated users on a managed browser.\n\nWhen this policy is set to 1, the ProxyOverrideRules policy will be applied at the user scope, even if that user is unaffiliated.",
+    "helpText": "",
+    "name": "EnableProxyOverrideRulesForAllUsers",
+    "displayName": "Allow proxy override rules for unaffiliated users",
+    "defaultOptionId": "device_vendor_msft_policy_config_microsoft_edge~policy~microsoft_edge~proxy_enableproxyoverriderulesforallusers_0",
+    "applicability": {
+        "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
+        "description": null,
+        "platform": "windows10",
+        "deviceMode": "none",
+        "technologies": "mdm",
+        "configurationServiceProviderVersion": "5.0",
+        "maximumSupportedVersion": null,
+        "minimumSupportedVersion": null,
+        "windowsSkus": [],
+        "requiresAzureAd": false,
+        "requiredAzureAdTrustType": "none"
+    },
+    "occurrence": {
+        "minDeviceOccurrence": 1,
+        "maxDeviceOccurrence": 1
+    },
+    "referredSettingInformationList": [],
+    "options": [
+        {
+            "itemId": "device_vendor_msft_policy_config_microsoft_edge~policy~microsoft_edge~proxy_enableproxyoverriderulesforallusers_0",
+            "description": null,
+            "helpText": null,
+            "name": "Disabled",
+            "displayName": "Disabled",
+            "optionValue": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue",
+                "settingValueTemplateReference": null,
+                "value": 0
+            },
+            "dependentOn": [],
+            "dependedOnBy": []
+        },
+        {
+            "itemId": "device_vendor_msft_policy_config_microsoft_edge~policy~microsoft_edge~proxy_enableproxyoverriderulesforallusers_1",
+            "description": null,
+            "helpText": null,
+            "name": "Enabled",
+            "displayName": "Enabled",
+            "optionValue": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue",
+                "settingValueTemplateReference": null,
+                "value": 1
+            },
+            "dependentOn": [],
+            "dependedOnBy": [
+                {
+                    "dependedOnBy": "device_vendor_msft_policy_config_microsoft_edge~policy~microsoft_edge~proxy_enableproxyoverriderulesforallusers_enableproxyoverriderulesforallusers",
+                    "required": true
+                }
+            ]
+        }
+    ]
+}

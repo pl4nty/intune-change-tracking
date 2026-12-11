@@ -1,0 +1,68 @@
+{
+    "@odata.type": "#microsoft.graph.deviceManagementConfigurationSettingGroupCollectionDefinition",
+    "accessTypes": "none",
+    "keywords": [
+        "Software Compliance"
+    ],
+    "infoUrls": [],
+    "occurrence": null,
+    "baseUri": "./Device/Vendor/MSFT/Policy",
+    "offsetUri": "/OpenExtensibilitySettings/InventoryAdaptor/windows_softwarecompliance_detections",
+    "rootDefinitionId": "windows_softwarecompliance_detections",
+    "categoryId": "5f1727ee-01f3-444f-87f2-10e237c4cabc",
+    "settingUsage": "compliance",
+    "uxBehavior": "default",
+    "visibility": "none",
+    "riskLevel": "low",
+    "id": "windows_softwarecompliance_detections",
+    "description": "Software detection rules used to evaluate device compliance.",
+    "helpText": null,
+    "name": "Detections",
+    "displayName": "Software detections",
+    "childIds": [
+        "windows_softwarecompliance_detections_softwarename",
+        "windows_softwarecompliance_detections_softwareid",
+        "windows_softwarecompliance_detections_intent",
+        "windows_softwarecompliance_detections_detectiontype",
+        "windows_softwarecompliance_detections_detectionvalue"
+    ],
+    "maximumCount": 400,
+    "minimumCount": 1,
+    "applicability": {
+        "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
+        "description": null,
+        "platform": "windows10",
+        "deviceMode": "none",
+        "technologies": "extensibility",
+        "configurationServiceProviderVersion": null,
+        "maximumSupportedVersion": null,
+        "minimumSupportedVersion": null,
+        "windowsSkus": [],
+        "requiresAzureAd": false,
+        "requiredAzureAdTrustType": "none"
+    },
+    "referredSettingInformationList": [],
+    "dependentOn": [],
+    "dependedOnBy": [
+        {
+            "dependedOnBy": "windows_softwarecompliance_detections_softwarename",
+            "required": true
+        },
+        {
+            "dependedOnBy": "windows_softwarecompliance_detections_softwareid",
+            "required": true
+        },
+        {
+            "dependedOnBy": "windows_softwarecompliance_detections_intent",
+            "required": true
+        },
+        {
+            "dependedOnBy": "windows_softwarecompliance_detections_detectiontype",
+            "required": true
+        },
+        {
+            "dependedOnBy": "windows_softwarecompliance_detections_detectionvalue",
+            "required": true
+        }
+    ]
+}

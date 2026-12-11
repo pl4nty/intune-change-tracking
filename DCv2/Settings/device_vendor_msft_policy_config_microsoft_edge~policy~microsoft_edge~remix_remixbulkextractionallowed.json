@@ -1,0 +1,75 @@
+{
+    "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingDefinition",
+    "accessTypes": "none",
+    "keywords": [
+        "RemixBulkExtractionAllowed",
+        "Allow bulk extraction in Custom Remixes",
+        "\\Microsoft Edge\\Remix settings",
+        "Both",
+        "Software\\Policies\\Microsoft\\Edge",
+        "Remix settings"
+    ],
+    "infoUrls": [],
+    "baseUri": "./Device/Vendor/MSFT/Policy",
+    "offsetUri": "/Config/microsoft_edge~Policy~microsoft_edge~Remix/RemixBulkExtractionAllowed",
+    "rootDefinitionId": "device_vendor_msft_policy_config_microsoft_edge~policy~microsoft_edge~remix_remixbulkextractionallowed",
+    "categoryId": "d18eaf40-9d60-4c92-902b-5586a6331f2b",
+    "settingUsage": "configuration",
+    "uxBehavior": "toggle",
+    "visibility": "settingsCatalog,template",
+    "riskLevel": "low",
+    "id": "device_vendor_msft_policy_config_microsoft_edge~policy~microsoft_edge~remix_remixbulkextractionallowed",
+    "description": "This policy allows your organization to control whether users can perform bulk extraction of page content, including images and links, with Custom Remixes in Microsoft Edge.\n\nIf you enable this policy, Custom Remixes can perform bulk extraction, subject to baseline Remix system safeguards.\n\nIf you disable this policy, requests to generate Custom Remixes that perform bulk extraction are blocked. Users see a message that their organization has blocked the action.\n\nThis policy applies only to Custom Remix generation. It doesn't prevent previously saved Custom Remixes from running or require them to be regenerated. Appearance Remix isn't affected.\n\nIf you don't configure this policy, no additional restriction on bulk extraction is applied.\n\nThis policy doesn't enable Remix when RemixAvailability disables it, allow Custom Remixes when RemixCustomRemixesAllowed disables them, or override RemixDomainBlocklist. Baseline Remix system safeguards are always enforced. Organizations can't use this policy to change those safeguards or author custom rules.",
+    "helpText": "",
+    "name": "RemixBulkExtractionAllowed",
+    "displayName": "Allow bulk extraction in Custom Remixes",
+    "defaultOptionId": "device_vendor_msft_policy_config_microsoft_edge~policy~microsoft_edge~remix_remixbulkextractionallowed_0",
+    "applicability": {
+        "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
+        "description": null,
+        "platform": "windows10",
+        "deviceMode": "none",
+        "technologies": "mdm",
+        "configurationServiceProviderVersion": "5.0",
+        "maximumSupportedVersion": null,
+        "minimumSupportedVersion": null,
+        "windowsSkus": [],
+        "requiresAzureAd": false,
+        "requiredAzureAdTrustType": "none"
+    },
+    "occurrence": {
+        "minDeviceOccurrence": 1,
+        "maxDeviceOccurrence": 1
+    },
+    "referredSettingInformationList": [],
+    "options": [
+        {
+            "itemId": "device_vendor_msft_policy_config_microsoft_edge~policy~microsoft_edge~remix_remixbulkextractionallowed_0",
+            "description": null,
+            "helpText": null,
+            "name": "Disabled",
+            "displayName": "Disabled",
+            "optionValue": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue",
+                "settingValueTemplateReference": null,
+                "value": 0
+            },
+            "dependentOn": [],
+            "dependedOnBy": []
+        },
+        {
+            "itemId": "device_vendor_msft_policy_config_microsoft_edge~policy~microsoft_edge~remix_remixbulkextractionallowed_1",
+            "description": null,
+            "helpText": null,
+            "name": "Enabled",
+            "displayName": "Enabled",
+            "optionValue": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue",
+                "settingValueTemplateReference": null,
+                "value": 1
+            },
+            "dependentOn": [],
+            "dependedOnBy": []
+        }
+    ]
+}

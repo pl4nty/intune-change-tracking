@@ -1,0 +1,77 @@
+{
+    "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingDefinition",
+    "accessTypes": "none",
+    "keywords": [
+        "Software Compliance"
+    ],
+    "infoUrls": [],
+    "occurrence": null,
+    "baseUri": "",
+    "offsetUri": "",
+    "rootDefinitionId": "windows_softwarecompliance_detections",
+    "categoryId": "5f1727ee-01f3-444f-87f2-10e237c4cabc",
+    "settingUsage": "compliance",
+    "uxBehavior": "default",
+    "visibility": "none",
+    "riskLevel": "low",
+    "id": "windows_softwarecompliance_detections_detectiontype",
+    "description": "The identifier type used to detect the software.",
+    "helpText": null,
+    "name": "DetectionType",
+    "displayName": "Detection type",
+    "defaultOptionId": null,
+    "applicability": {
+        "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
+        "description": null,
+        "platform": "windows10",
+        "deviceMode": "none",
+        "technologies": "extensibility",
+        "configurationServiceProviderVersion": null,
+        "maximumSupportedVersion": null,
+        "minimumSupportedVersion": null,
+        "windowsSkus": [],
+        "requiresAzureAd": false,
+        "requiredAzureAdTrustType": "none"
+    },
+    "referredSettingInformationList": [],
+    "options": [
+        {
+            "itemId": "windows_softwarecompliance_detections_detectiontype_msiproductcode",
+            "description": null,
+            "helpText": null,
+            "name": "MsiProductCode",
+            "displayName": "MSI product code",
+            "optionValue": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingValue",
+                "settingValueTemplateReference": null,
+                "value": "msiproductcode"
+            },
+            "dependentOn": [
+                {
+                    "dependentOn": "windows_softwarecompliance_detections",
+                    "parentSettingId": "windows_softwarecompliance_detections"
+                }
+            ],
+            "dependedOnBy": []
+        },
+        {
+            "itemId": "windows_softwarecompliance_detections_detectiontype_packagefullname",
+            "description": null,
+            "helpText": null,
+            "name": "PackageFullName",
+            "displayName": "Package full name",
+            "optionValue": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationStringSettingValue",
+                "settingValueTemplateReference": null,
+                "value": "packagefullname"
+            },
+            "dependentOn": [
+                {
+                    "dependentOn": "windows_softwarecompliance_detections",
+                    "parentSettingId": "windows_softwarecompliance_detections"
+                }
+            ],
+            "dependedOnBy": []
+        }
+    ]
+}

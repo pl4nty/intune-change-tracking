@@ -1,0 +1,80 @@
+{
+    "@odata.type": "#microsoft.graph.deviceManagementConfigurationChoiceSettingDefinition",
+    "accessTypes": "none",
+    "keywords": [
+        "RemixDomainBlocklist",
+        "Block Remix on specified domains",
+        "\\Microsoft Edge\\Remix settings",
+        "Both",
+        "Software\\Policies\\Microsoft\\Edge",
+        "Remix settings"
+    ],
+    "infoUrls": [],
+    "baseUri": "./User/Vendor/MSFT/Policy",
+    "offsetUri": "/Config/microsoft_edge~Policy~microsoft_edge~Remix/RemixDomainBlocklist",
+    "rootDefinitionId": "user_vendor_msft_policy_config_microsoft_edge~policy~microsoft_edge~remix_remixdomainblocklist",
+    "categoryId": "d18eaf40-9d60-4c92-902b-5586a6331f2b",
+    "settingUsage": "configuration",
+    "uxBehavior": "toggle",
+    "visibility": "settingsCatalog,template",
+    "riskLevel": "low",
+    "id": "user_vendor_msft_policy_config_microsoft_edge~policy~microsoft_edge~remix_remixdomainblocklist",
+    "description": "This policy allows your organization to control where users can create and use Remix in Microsoft Edge.\n\nIf you configure this policy, Custom and Appearance Remixes are unavailable on pages matching the specified domains. Saved remixes can't run automatically on those pages.\n\nSpecify a list of domain names. Each list entry can contain multiple domains separated by commas or semicolons. Leading and trailing whitespace is ignored.\n\nA domain or a pattern such as '*.contoso.com' matches that domain and its subdomains. The pattern '*' matches all domains. Matching isn't case-sensitive and doesn't match unrelated domains with a similar suffix. Full URLs, paths, and regular expressions aren't supported.\n\nIf the list includes a hostname or hostname pattern, Remix is also unavailable on all pages whose URLs use an IPv4 or IPv6 address. This safeguard prevents users from bypassing domain restrictions by using an IP address.\n\nIf any domain pattern is invalid, the entire list is rejected, including otherwise valid domains.\n\nIf you don't configure this policy or configure an empty list, no additional domain restrictions are applied.\n\nThis policy doesn't enable Remix when RemixAvailability disables it. Domain restrictions apply regardless of RemixCustomRemixesAllowed and RemixBulkExtractionAllowed. Baseline Remix system safeguards are always enforced and can't be changed by this policy.\n\nExample value:\n\ncontoso.com\n*.fabrikam.com;example.net",
+    "helpText": "",
+    "name": "RemixDomainBlocklist",
+    "displayName": "Block Remix on specified domains (User)",
+    "defaultOptionId": "user_vendor_msft_policy_config_microsoft_edge~policy~microsoft_edge~remix_remixdomainblocklist_0",
+    "applicability": {
+        "@odata.type": "#microsoft.graph.deviceManagementConfigurationWindowsSettingApplicability",
+        "description": null,
+        "platform": "windows10",
+        "deviceMode": "none",
+        "technologies": "mdm",
+        "configurationServiceProviderVersion": "5.0",
+        "maximumSupportedVersion": null,
+        "minimumSupportedVersion": null,
+        "windowsSkus": [],
+        "requiresAzureAd": false,
+        "requiredAzureAdTrustType": "none"
+    },
+    "occurrence": {
+        "minDeviceOccurrence": 1,
+        "maxDeviceOccurrence": 1
+    },
+    "referredSettingInformationList": [],
+    "options": [
+        {
+            "itemId": "user_vendor_msft_policy_config_microsoft_edge~policy~microsoft_edge~remix_remixdomainblocklist_0",
+            "description": null,
+            "helpText": null,
+            "name": "Disabled",
+            "displayName": "Disabled",
+            "optionValue": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue",
+                "settingValueTemplateReference": null,
+                "value": 0
+            },
+            "dependentOn": [],
+            "dependedOnBy": []
+        },
+        {
+            "itemId": "user_vendor_msft_policy_config_microsoft_edge~policy~microsoft_edge~remix_remixdomainblocklist_1",
+            "description": null,
+            "helpText": null,
+            "name": "Enabled",
+            "displayName": "Enabled",
+            "optionValue": {
+                "@odata.type": "#microsoft.graph.deviceManagementConfigurationIntegerSettingValue",
+                "settingValueTemplateReference": null,
+                "value": 1
+            },
+            "dependentOn": [],
+            "dependedOnBy": [
+                {
+                    "dependedOnBy": "user_vendor_msft_policy_config_microsoft_edge~policy~microsoft_edge~remix_remixdomainblocklist_remixdomainblocklistdesc",
+                    "required": true
+                }
+            ]
+        }
+    ]
+}
